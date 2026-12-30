@@ -1,0 +1,458 @@
+[
+  {
+    "id": "landscape-01-rainbow-over-kauai",
+    "title": "Rainbow over Kauai",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "Tall palm trees against a grey sky with a double rainbow behind them, Kauai",
+    "width": 7728,
+    "height": 5152,
+    "placeholder": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoQAAsAA4BaJYwCdADDk+c4APzquGimUwVvRjltGSDAMNT6HfP4ma2PqY+T5G8t8eeBivllxAS6gFpbk7WexILwAAA=",
+    "sources": [
+      {
+        "src": "photos/landscape-01-rainbow-over-kauai-mxydua5k-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-01-rainbow-over-kauai-mxydua5k-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-01-rainbow-over-kauai-mxydua5k-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "editorial-03-metropolis-madrid-bw",
+    "title": "Metropolis, Madrid",
+    "category": "Editorial",
+    "framed": false,
+    "alt": "Black and white photograph of the domed Metropolis building in Madrid, with ornate details and a winged statue on top",
+    "width": 4243,
+    "height": 6364,
+    "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JaQAD5bmsWMi3RxlRv1pnJQAA/u1dihRBwxQGW3UhooUgWUHoIIFDQn2NVmRG96wXXuYMXzoPTU8Kb3SJarnbjhDZiXw/jvDxQSjtcx0ZiPV7WHZJlkA9hsu+H/ZrDkB+FaUKPjGDw37O+6nrOzfL9gAAAA==",
+    "sources": [
+      {
+        "src": "photos/editorial-03-metropolis-madrid-bw-mxydua3d-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/editorial-03-metropolis-madrid-bw-mxydua3d-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/editorial-03-metropolis-madrid-bw-mxydua3d-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "lifestyle-04-red-tulip-bw",
+    "title": "Red tulip",
+    "category": "Lifestyle",
+    "framed": false,
+    "alt": "Black and white photograph of a hand holding a single tulip against a sunlit linen curtain",
+    "width": 5152,
+    "height": 7728,
+    "placeholder": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoQABgAPu1orU2ppqSiMAgBMB2JaQAD5FIitq1FHluhcCsQzgAA/tZuL4uQmn9KL1POr7vplnmu+AeoPi6TbCtglWs52KxLZX2RdtUcFZVC2m0O7SwT0VMDWRibyiAr3DVpBM/MGGl1L9tAAAA=",
+    "sources": [
+      {
+        "src": "photos/lifestyle-04-red-tulip-bw-mxydv1mv-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/lifestyle-04-red-tulip-bw-mxydv1mv-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/lifestyle-04-red-tulip-bw-mxydv1mv-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-05-lifeguard-tower-hermosa-beach",
+    "title": "Lifeguard tower, Hermosa Beach",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "A lifeguard tower on an empty beach at dusk under a pink sky, Hermosa Beach",
+    "width": 7346,
+    "height": 4897,
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAsAA4BaJZQCdAELVc9sJwAA/rD+MuFIeKigyIl9HNfICoRLjUAgCIC2AAAA",
+    "sources": [
+      {
+        "src": "photos/landscape-05-lifeguard-tower-hermosa-beach-mxydua6f-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-05-lifeguard-tower-hermosa-beach-mxydua6f-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-05-lifeguard-tower-hermosa-beach-mxydua6f-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-07-hanalei-valley",
+    "title": "Hanalei Valley",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "A single palm tree above the green fields of Hanalei Valley with misty mountains behind",
+    "width": 5152,
+    "height": 7728,
+    "placeholder": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdMoBOACIw8fi/iFZuy5BqUADf+XCdW6Xqhwv8Rq8YsoIdV8dHXSjAs3EjzjcAzOqqQlP5Pp0x8hGnYj7qa7O3PA+kme8ZRHeAj1rTAYghYnxwJfjDkhsKVv5BagOJgly8dkj7jfVzNj3NtYzqKWakb71by4vqsc7uQn1bDBWLK9lCbwAA",
+    "sources": [
+      {
+        "src": "photos/landscape-07-hanalei-valley-mxydua57-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-07-hanalei-valley-mxydua57-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-07-hanalei-valley-mxydua57-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "brand-08-book-stack",
+    "title": "Book stack",
+    "category": "Brand",
+    "framed": false,
+    "alt": "A hand holding a stack of books in front of a hanging plant",
+    "width": 5152,
+    "height": 7728,
+    "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwACPggNJOXsk822SEQAD+cZ2cJXKp8TZRO/MHPd647xi3lnIAt+dQRgIZrcwZR4HNhfqi4I4zU81P2T554iQmweendAhcNjBaBETUXktBMUqSoCZGDYGGrNqY90c1COuhaOt4AAA=",
+    "sources": [
+      {
+        "src": "photos/brand-08-book-stack-mxydv1n7-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/brand-08-book-stack-mxydv1n7-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/brand-08-book-stack-mxydv1n7-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-09-path-through-the-rift-iceland",
+    "title": "Path through the rift, Iceland",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "A path running between two dark lava rock walls, Iceland",
+    "width": 7728,
+    "height": 5152,
+    "placeholder": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAABwAQCdASoQAAsAA4BaJYwAAVwoAAD+7QrDekL95uKttlCOPa+KD+39pj4H2nRFk+6HjZ/VYWmXBxkV8pK8ix3nwSchWoAA",
+    "sources": [
+      {
+        "src": "photos/landscape-09-path-through-the-rift-iceland-mxydua6n-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-09-path-through-the-rift-iceland-mxydua6n-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-09-path-through-the-rift-iceland-mxydua6n-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "lifestyle-10-dried-branches",
+    "title": "Dried branches",
+    "category": "Lifestyle",
+    "framed": false,
+    "alt": "Dried red branches in a dark vase on a table in warm afternoon light",
+    "width": 4561,
+    "height": 6922,
+    "placeholder": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdMoR3AdEM7hoG5E7MWR4s0N+T+oAA/tzPe0nmTOJZl9g6kf1NnKXaF5jaUmk1yMufaDma5TSelssDrGVYY8ti9tTPbNZAndQxVHTfXXc8lijJpnoAI7H5Xx+5xvCkA2G2qfWvme9KE6fJJzXEK8G6egdK2GHVDpGndJur7hntdb0X9yCQNJkG9VQCuicAAA==",
+    "sources": [
+      {
+        "src": "photos/lifestyle-10-dried-branches-mxydv1s1-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/lifestyle-10-dried-branches-mxydv1s1-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/lifestyle-10-dried-branches-mxydv1s1-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "editorial-11-park-bench-madrid",
+    "title": "Park bench, Madrid",
+    "category": "Editorial",
+    "framed": false,
+    "alt": "A wooden park bench beside a stone balustrade with fallen leaves, Madrid",
+    "width": 4436,
+    "height": 2957,
+    "placeholder": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYgCdAD2NWqgmVAIAP6tQvQZxZdqQvJb+5yb07S0mxVrdHrc/OKBUX0oTpG/cc2i4/uYjCBvLm8nclhKLvIJK5HWAkjNboI4AAAA",
+    "sources": [
+      {
+        "src": "photos/editorial-11-park-bench-madrid-mxydua2v-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/editorial-11-park-bench-madrid-mxydua2v-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/editorial-11-park-bench-madrid-mxydua2v-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-12-seabird-over-the-surf-kauai-bw",
+    "title": "Seabird over the surf, Kauai",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "Black and white photograph of a seabird gliding over white surf breaking on a rocky coast, Kauai",
+    "width": 3300,
+    "height": 1856,
+    "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAACQAQCdASoQAAkAA4BaJaQAAqGyD2oA3aEFG4WliVm8nQmi986neduJprTEMLmzeKNhUvjAi7XuqYHuQAAAAA==",
+    "sources": [
+      {
+        "src": "photos/landscape-12-seabird-over-the-surf-kauai-bw-my9h6zdz-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-12-seabird-over-the-surf-kauai-bw-my9h6zdz-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-12-seabird-over-the-surf-kauai-bw-my9h6zdz-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "editorial-13-hibiscus",
+    "title": "Hibiscus",
+    "category": "Editorial",
+    "framed": false,
+    "alt": "Two red hibiscus flowers among dark green leaves",
+    "width": 7728,
+    "height": 5152,
+    "placeholder": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJQBOgBjvnihdu8gAAP73xY3uSp8TbGxGapdpiNRAVWupb0O2dFoSPUva0plm7qt+Jep094TRoCOwjka1ttES1KEVqDogAAA=",
+    "sources": [
+      {
+        "src": "photos/editorial-13-hibiscus-mxydua67-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/editorial-13-hibiscus-mxydua67-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/editorial-13-hibiscus-mxydua67-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-15-manhattan-beach-pier",
+    "title": "Manhattan Beach Pier",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "Black and white photograph of Manhattan Beach Pier stretching out over the sea",
+    "width": 3024,
+    "height": 4032,
+    "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JaQAAW9M0D3z+AAD+6uSbw4z/8r7u1fzo/bT1XooMQQjcPyBdaAuetN/uZwlcGdvNXxnp6HmTpgAA",
+    "sources": [
+      {
+        "src": "photos/landscape-15-manhattan-beach-pier-mxydua8j-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-15-manhattan-beach-pier-mxydua8j-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-15-manhattan-beach-pier-mxydua8j-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-17-palm-grove-kauai",
+    "title": "Palm grove, Kauai",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "A grove of tall, leaning palm trees with the ocean behind, Kauai",
+    "width": 3751,
+    "height": 6001,
+    "placeholder": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAAAQBACdASoQABoAPu1iqU2ppaOiMAgBMB2JZgCdGuAATSSSAlpAZ656YADMR1QVzXICwl6wGyIF4I53zrhgW8GIj/y67pJCyjh/wy/Q30DbkIB/Ow7gL+jiovAPjJfg61EoUkrc2CIFVaVsytdHKpgl7gTj4/RtVJ3dyoMuvFKiTxD750zE/vVNB4b2acb3UP4I4v5uHpWqxobEyEgjtxKH32xxIGy3rr/t2SaBn+6GTOfe2Y00iam45s/gAA==",
+    "sources": [
+      {
+        "src": "photos/landscape-17-palm-grove-kauai-mxydua3u-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-17-palm-grove-kauai-mxydua3u-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-17-palm-grove-kauai-mxydua3u-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-19-storm-light-iceland",
+    "title": "Storm light, Iceland",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "Sunlight breaking through storm clouds over a lake and mossy lava rock, Iceland",
+    "width": 7728,
+    "height": 5152,
+    "placeholder": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJZQAAsSIjag4CcAA+XcdHyXOp9ICTZkDDoc2oZmYFOwvsAbxRroqTiP9ocFKIwuv9nxzTSu4+ySC4u8+Wo0AAAA=",
+    "sources": [
+      {
+        "src": "photos/landscape-19-storm-light-iceland-mxydua7k-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-19-storm-light-iceland-mxydua7k-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-19-storm-light-iceland-mxydua7k-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "editorial-21-mahalo",
+    "title": "Mahalo",
+    "category": "Editorial",
+    "framed": false,
+    "alt": "Black and white photograph of a wooden gateway with a sign reading Mahalo",
+    "width": 7481,
+    "height": 4987,
+    "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJaQAAqAXO9tkSxQA/ubSqv95Q7OuA1cYuRUXiO0e5L6Z8pofW7lJHNnpiM3nUj2OAKAuIxm9ZBGeX829M+weumsaKDcul5YAAA==",
+    "sources": [
+      {
+        "src": "photos/editorial-21-mahalo-mxydua3l-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/editorial-21-mahalo-mxydua3l-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/editorial-21-mahalo-mxydua3l-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "landscape-23-hala-tree",
+    "title": "Hala tree",
+    "category": "Landscape",
+    "framed": false,
+    "alt": "A hala tree with spiky leaves and fruit against a deep blue sea",
+    "width": 4835,
+    "height": 7253,
+    "placeholder": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3AB/NplNLRngxvepwAP4fjw1x+6sm61Tj7ACGQVp2zDYBtRGlmAQUcTEcWFF4QyaglU6QqwA0bS/HuIa//VFBlzvBf3+rJNrYvu58D5cAKTNlbsrLBU3nuMadRRCwUpsnvhSShPMl2/r+MiV0AA==",
+    "sources": [
+      {
+        "src": "photos/landscape-23-hala-tree-mxydua4v-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/landscape-23-hala-tree-mxydua4v-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/landscape-23-hala-tree-mxydua4v-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "brand-24-open-book",
+    "title": "Open book",
+    "category": "Brand",
+    "framed": false,
+    "alt": "Close-up of a hand holding an open book on a lap",
+    "width": 5152,
+    "height": 7728,
+    "placeholder": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdMoADK/XnceiExEs3jhSAAP6u4ZVqy+GFLolv1p4bbcInmULhDKENCJmYZTKX3HFIu5omd0jQWtMqof9Rg2JjFKbetj00abDTVZJVHs0RJQMab3145khI23dyP+F+uF650hZfEFdfAAAAAA==",
+    "sources": [
+      {
+        "src": "photos/brand-24-open-book-mxydv1rd-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/brand-24-open-book-mxydv1rd-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/brand-24-open-book-mxydv1rd-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "editorial-25-metro-la-latina-madrid",
+    "title": "Metro La Latina, Madrid",
+    "category": "Editorial",
+    "framed": false,
+    "alt": "Black and white photograph of the Metro sign for La Latina station in Madrid",
+    "width": 6636,
+    "height": 4563,
+    "placeholder": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAQCdASoQAAsAA4BaJaQAD4wK+KXwAAD+CiHsBPxa0I78E5Kj7hOttlu4fr5i9u2WWS1+AdJXCVpbCyE1AWlhdFaAEQjxH8K75tIClMAR+cV9vGrrppzl3Xudc0FGS/xE1Pf8o+3IkkAA",
+    "sources": [
+      {
+        "src": "photos/editorial-25-metro-la-latina-madrid-mxydua81-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/editorial-25-metro-la-latina-madrid-mxydua81-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/editorial-25-metro-la-latina-madrid-mxydua81-1920.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "lifestyle-28-behind-the-book",
+    "title": "Behind the book",
+    "category": "Lifestyle",
+    "framed": false,
+    "alt": "A woman on an orange sofa holding a book up in front of her face, framed art on the wall behind",
+    "width": 2048,
+    "height": 1531,
+    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAQCdASoQAAwAA4BaJbACdACRVGt/oAD+tBtsjKW3YetU3ptv5EdEQPdmSn4W1R2sZ7JZCMsNde2hTgo80eeyijbwdn/eFk30/FgvXFzaNCmiu+K0V7T5Lf18Rb+AAAA=",
+    "sources": [
+      {
+        "src": "photos/lifestyle-28-behind-the-book-mxydv1nm-480.webp",
+        "width": 480
+      },
+      {
+        "src": "photos/lifestyle-28-behind-the-book-mxydv1nm-960.webp",
+        "width": 960
+      },
+      {
+        "src": "photos/lifestyle-28-behind-the-book-mxydv1nm-1920.webp",
+        "width": 1920
+      }
+    ]
+  }
+]

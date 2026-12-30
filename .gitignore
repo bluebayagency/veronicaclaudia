@@ -1,0 +1,29 @@
+# Installed packages: recreate with npm install
+node_modules/
+
+# Built site: recreate with npm run build
+dist/
+
+# Full-size originals: kept on this computer only, never committed
+photos/**/*.jpg
+photos/**/*.jpeg
+photos/**/*.png
+photos/**/*.tif
+photos/**/*.tiff
+photos/**/*.webp
+photos/**/*.avif
+removed-photos/
+
+# Hidden files left by Mac, Windows and editors
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+Icon?
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*~
+*.swp
+*.tmp
+.~lock.*
