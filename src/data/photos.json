@@ -120,30 +120,6 @@
     ]
   },
   {
-    "id": "brand-08-book-stack",
-    "title": "Book stack",
-    "category": "Brand",
-    "framed": false,
-    "alt": "A hand holding a stack of books in front of a hanging plant",
-    "width": 5152,
-    "height": 7728,
-    "placeholder": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwACPggNJOXsk822SEQAD+cZ2cJXKp8TZRO/MHPd647xi3lnIAt+dQRgIZrcwZR4HNhfqi4I4zU81P2T554iQmweendAhcNjBaBETUXktBMUqSoCZGDYGGrNqY90c1COuhaOt4AAA=",
-    "sources": [
-      {
-        "src": "photos/brand-08-book-stack-mxydv1n7-480.webp",
-        "width": 480
-      },
-      {
-        "src": "photos/brand-08-book-stack-mxydv1n7-960.webp",
-        "width": 960
-      },
-      {
-        "src": "photos/brand-08-book-stack-mxydv1n7-1920.webp",
-        "width": 1920
-      }
-    ]
-  },
-  {
     "id": "landscape-09-path-through-the-rift-iceland",
     "title": "Path through the rift, Iceland",
     "category": "Landscape",
@@ -432,25 +408,25 @@
     ]
   },
   {
-    "id": "lifestyle-28-reading-on-the-sofa",
+    "id": "lifestyle-28-reading-on-the-sofa-bw",
     "title": "Reading on the sofa",
     "category": "Lifestyle",
     "framed": false,
-    "alt": "A woman sitting cross-legged on an orange sofa, her face hidden behind an open book, with plants and framed prints on the wall behind",
+    "alt": "Black and white photograph of a woman sitting cross-legged on a sofa, her face hidden behind an open book, with plants and framed prints on the wall behind",
     "width": 7728,
     "height": 5152,
-    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJbACdACqmdfBcAD31n/+kZTwzklv0Gs4zRsJ4bqffQyhMyqm/L/4Of+KOlU4GYxIJWutS07V4+DZI0+HxqWvgQWCYDO60xJgcZKAAAA=",
+    "placeholder": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJaQAAmf5mEjYAAD31C16JlOtIopLpcyU1qBab2/dOXLPaMyZx0SayyHIdwJMxFjpS3j2wAAAAA==",
     "sources": [
       {
-        "src": "photos/lifestyle-28-reading-on-the-sofa-my9jg3pl-480.webp",
+        "src": "photos/lifestyle-28-reading-on-the-sofa-bw-my9jg3pl-480.webp",
         "width": 480
       },
       {
-        "src": "photos/lifestyle-28-reading-on-the-sofa-my9jg3pl-960.webp",
+        "src": "photos/lifestyle-28-reading-on-the-sofa-bw-my9jg3pl-960.webp",
         "width": 960
       },
       {
-        "src": "photos/lifestyle-28-reading-on-the-sofa-my9jg3pl-1920.webp",
+        "src": "photos/lifestyle-28-reading-on-the-sofa-bw-my9jg3pl-1920.webp",
         "width": 1920
       }
     ]

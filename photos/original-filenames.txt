@@ -5,11 +5,11 @@ Lifestyle/04 Red tulip (bw).jpg  <-  DSCF2182.jpg
 Landscape/05 Lifeguard tower, Hermosa Beach.jpg  <-  2025-oct-hermosa-beach-california-1694.jpg
 Brand/06 In the garden.jpg  <-  DSCF2346.jpg
 Landscape/07 Hanalei Valley.jpg  <-  2025-jan-kauai-hawaii-0734.jpg
-Brand/08 Book stack.jpg  <-  DSCF2183.jpg
+removed-photos/08 Book stack.jpg  <-  DSCF2183.jpg
 Landscape/09 Path through the rift, Iceland.jpg  <-  2025-september-reykjavik-iceland-1405.jpg
 Lifestyle/10 Dried branches.jpg  <-  DSCF2273.jpg
 Editorial/11 Park bench, Madrid.jpg  <-  2025-december-madrid-spain-1764.jpg
-Lifestyle/28 Reading on the sofa.jpg  <-  DSCF2219.jpg
+Lifestyle/28 Reading on the sofa (bw).jpg  <-  DSCF2219.jpg
 Editorial/13 Hibiscus.jpg  <-  2025-jan-kauai-hawaii-0878.jpg
 Brand/14 At the desk.jpg  <-  DSCF2328.jpg
 Landscape/15 Manhattan Beach Pier.jpg  <-  IMG_0536.jpg
