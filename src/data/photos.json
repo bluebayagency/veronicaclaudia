@@ -432,25 +432,25 @@
     ]
   },
   {
-    "id": "lifestyle-28-behind-the-book",
-    "title": "Behind the book",
+    "id": "lifestyle-28-reading-on-the-sofa",
+    "title": "Reading on the sofa",
     "category": "Lifestyle",
     "framed": false,
-    "alt": "A woman on an orange sofa holding a book up in front of her face, framed art on the wall behind",
-    "width": 2048,
-    "height": 1531,
-    "placeholder": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAQCdASoQAAwAA4BaJbACdACRVGt/oAD+tBtsjKW3YetU3ptv5EdEQPdmSn4W1R2sZ7JZCMsNde2hTgo80eeyijbwdn/eFk30/FgvXFzaNCmiu+K0V7T5Lf18Rb+AAAA=",
+    "alt": "A woman sitting cross-legged on an orange sofa, her face hidden behind an open book, with plants and framed prints on the wall behind",
+    "width": 7728,
+    "height": 5152,
+    "placeholder": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJbACdACqmdfBcAD31n/+kZTwzklv0Gs4zRsJ4bqffQyhMyqm/L/4Of+KOlU4GYxIJWutS07V4+DZI0+HxqWvgQWCYDO60xJgcZKAAAA=",
     "sources": [
       {
-        "src": "photos/lifestyle-28-behind-the-book-mxydv1nm-480.webp",
+        "src": "photos/lifestyle-28-reading-on-the-sofa-my9jg3pl-480.webp",
         "width": 480
       },
       {
-        "src": "photos/lifestyle-28-behind-the-book-mxydv1nm-960.webp",
+        "src": "photos/lifestyle-28-reading-on-the-sofa-my9jg3pl-960.webp",
         "width": 960
       },
       {
-        "src": "photos/lifestyle-28-behind-the-book-mxydv1nm-1920.webp",
+        "src": "photos/lifestyle-28-reading-on-the-sofa-my9jg3pl-1920.webp",
         "width": 1920
       }
     ]
