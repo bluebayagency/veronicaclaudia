@@ -35,6 +35,7 @@ Put each photo in `photos/<Category>/<number> <Title>.jpg`, for example
 - End a file name with `(bw)` to show it in black and white. Only the site's copies change, not your file. Both can be used together.
 - Full-size exports are fine. Smaller WebP versions are created for the site, and originals are never published.
 - For screen readers, describe each photo in `photos/descriptions.json`.
+- To crop a photo on the site without changing your file, add it to `photos/crops.json` with `left`, `top`, `width` and `height` as fractions of the photo (0.1 = 10%).
 
 `photos/original-filenames.txt` lists the camera file name each photo came from.
 

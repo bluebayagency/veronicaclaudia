@@ -17,9 +17,12 @@ const slugify = (text) =>
 
 const exists = (file) => stat(file).then(() => true, () => false)
 
-const descriptions = JSON.parse(
-  await readFile(path.join(SOURCE, 'descriptions.json'), 'utf8').catch(() => '{}'),
-)
+const readJson = async (name) =>
+  JSON.parse(await readFile(path.join(SOURCE, name), 'utf8').catch(() => '{}'))
+
+const descriptions = await readJson('descriptions.json')
+// Optional crop per photo, as fractions of the photo: { "Category/Name.jpg": { left, top, width, height } }.
+const crops = await readJson('crops.json')
 
 const files = []
 for (const folder of await readdir(SOURCE, { withFileTypes: true }).catch(() => [])) {
@@ -57,13 +60,27 @@ for (const { category, name } of files) {
   const blackAndWhite = /\(bw\)/i.test(markers)
   const title =
     base.slice(0, base.length - markers.length).replace(/^\d+[\s._-]*/, '').replace(/_/g, ' ') || category
+  const crop = crops[`${category}/${name}`]
   const { mtimeMs } = await stat(file)
   const id = `${slugify(category)}-${slugify(base)}`
-  const version = Math.round(mtimeMs).toString(36)
+  // A changed crop gets new file names, so the old copies are replaced.
+  const cropKey = crop ? `-c${slugify([crop.left, crop.top, crop.width, crop.height].join('-'))}` : ''
+  const version = Math.round(mtimeMs).toString(36) + cropKey
 
   // autoOrient applies the camera's rotation flag before anything is measured.
-  // "(bw)" converts the site's copies to black and white; the original file is not changed.
-  const image = sharp(file).autoOrient()
+  // Cropping and "(bw)" change only the site's copies; the original file is not changed.
+  let image = sharp(await sharp(file).autoOrient().toBuffer())
+  if (crop) {
+    const { width: w, height: h } = await image.metadata()
+    const left = Math.round(crop.left * w)
+    const top = Math.round(crop.top * h)
+    image = image.extract({
+      left,
+      top,
+      width: Math.min(Math.round(crop.width * w), w - left),
+      height: Math.min(Math.round(crop.height * h), h - top),
+    })
+  }
   if (blackAndWhite) image.grayscale()
   const { data, info } = await image.toBuffer({ resolveWithObject: true })
   const widths = [...new Set(WIDTHS.map((w) => Math.min(w, info.width)))]
