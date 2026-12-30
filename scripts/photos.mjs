@@ -22,11 +22,18 @@ const descriptions = JSON.parse(
 )
 
 const files = []
-for (const folder of await readdir(SOURCE, { withFileTypes: true })) {
+for (const folder of await readdir(SOURCE, { withFileTypes: true }).catch(() => [])) {
   if (!folder.isDirectory()) continue
   for (const name of await readdir(path.join(SOURCE, folder.name))) {
     if (IMAGE.test(name)) files.push({ category: folder.name, name })
   }
+}
+
+// The originals are kept out of git, so a hosting service that builds from the repository has none.
+// It then uses the committed web copies and manifest as they are, instead of wiping them.
+if (files.length === 0) {
+  console.log(`No originals in ${SOURCE}/: keeping the existing web copies in ${OUTPUT}/`)
+  process.exit(0)
 }
 
 const orderOf = (name) => Number(/^\d+/.exec(name)?.[0] ?? Infinity)
