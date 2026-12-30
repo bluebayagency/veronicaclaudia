@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { EmailLink } from '../components/EmailLink'
 import { GalleryWall } from '../components/GalleryWall'
 import { Lightbox } from '../components/Lightbox'
 import { photos } from '../data/photos'
@@ -28,7 +29,7 @@ export function GalleryLayout() {
             <p key={paragraph} className="mb-4 text-pretty">{paragraph}</p>
           ))}
           <p className="flex flex-wrap justify-center gap-x-6 pt-2">
-            <a href={`mailto:${site.email}`} className={`${link} underline underline-offset-4`}>{site.email}</a>
+            <EmailLink email={site.email} className={`${link} underline underline-offset-4`}>{site.emailLabel}</EmailLink>
             {site.links.map((item) => (
               <a key={item.url} href={item.url} className={link}>{item.label}</a>
             ))}

@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { CategoryFilter } from '../components/CategoryFilter'
+import { EmailLink } from '../components/EmailLink'
 import { Lightbox } from '../components/Lightbox'
 import { MasonryGrid } from '../components/MasonryGrid'
 import { categories, photos } from '../data/photos'
@@ -58,12 +59,12 @@ export function MasonryLayout() {
         >
           <h2 className="text-mute">Contact</h2>
           <div>
-            <a
-              href={`mailto:${site.email}`}
+            <EmailLink
+              email={site.email}
               className="text-[clamp(1.5rem,3vw,2.25rem)] leading-[1.2] tracking-[-0.02em] break-words underline decoration-1 underline-offset-[0.2em] transition-opacity hover:opacity-60"
             >
-              {site.email}
-            </a>
+              {site.emailLabel}
+            </EmailLink>
             {site.links.length > 0 && (
               <ul className="-mx-2.5 mt-6 flex flex-wrap">
                 {site.links.map((link) => (

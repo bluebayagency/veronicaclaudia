@@ -14,7 +14,9 @@ export const site = {
     'Veronica Claudia is a Los Angeles photographer working with natural light, quiet places and simple forms.',
     'The work is about capturing moments in time: a turn, a glance, a shadow about to move. Available light and a mix of textures, from fabric and skin to stone and water, shape every frame.',
   ],
-  email: 'hello@veronicaclaudia.com',
+  email: 'veronica.claudia.photography@gmail.com',
+  /** The words shown for the email link. */
+  emailLabel: 'veronica.claudia.photography@gmail.com',
   /** For example: { label: 'Instagram', url: 'https://instagram.com/yourname' } */
   links: [] as { label: string; url: string }[],
 }
